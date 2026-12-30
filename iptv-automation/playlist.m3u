@@ -173,6 +173,8 @@ https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playli
 http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 group-title="News",Mekameleen TV (1080p)
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1 group-title="General",Meltem TV (720p)
+https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 #EXTINF:-1 group-title="Undefined",Mercan TV (576p)
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
 #EXTINF:-1 group-title="Kids",Minika Cocuk (720p)
@@ -235,6 +237,10 @@ http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 #EXTINF:-1 group-title="Undefined",Ton TV (1080p)
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" group-title="Turkiye - Esas",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Undefined",TRT 2 (1440p)
+https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="News",TRT Arabi (1440p)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="Undefined",TRT Avaz (1440p)
@@ -243,8 +249,14 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="Kids",TRT Diyanet Cocuk (1440p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Education",TRT EBA (720p)
-https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="General",TRT Genc (1440p)
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr" group-title="Xeber",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Undefined",TRT Kurdi (1440p)
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Music",TRT Muzik (1440p)
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTSpor.tr" group-title="Idman",TRT Spor
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 group-title="Undefined",TRT Turk (1440p)
@@ -311,8 +323,6 @@ https://hls.radyogunes.com/live-video/visual.m3u8
 https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
 #EXTINF:-1 group-title="Religious",Al Zahra TV Turkish (720p)
 https://live.al-zahratv.com/live/playlist.m3u8
-#EXTINF:-1 tvg-id="TRT1.tr" group-title="Turkiye - Esas",TRT 1
-https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 #EXTINF:-1 tvg-id="ATV.tr" group-title="Turkiye - Esas",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-id="NowTV.tr" group-title="Turkiye - Esas",NOW TV
@@ -336,35 +346,35 @@ https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Eglence",BEGEN TV
 https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
 #EXTINF:-1 group-title="azeri-muzik",kanal-65
-https://v2.catcast.tv/content/47437/index.m3u8?token=8926aa3f98f802df1da4c60ac1764420
+https://v2.catcast.tv/content/47437/index.m3u8?token=db7b2d6f80d10ebd42bf6cd3afa2c940
 #EXTINF:-1 group-title="azeri-muzik",now-music
-https://v2.catcast.tv/content/48694/index.m3u8?token=bf8c25d5e0dd810eaa6a4b12d5bb61e8
+https://v2.catcast.tv/content/48694/index.m3u8?token=e1302a9cc76e356fd5bfedaf70d294bd
 #EXTINF:-1 group-title="azeri-muzik",rihatmusic
-https://v2.catcast.tv/content/48076/index.m3u8?token=f52e270ce06278f36d32e3bf0f495786
+https://v2.catcast.tv/content/48076/index.m3u8?token=c8b091bfd9ee0dbdf253249babed297c
 #EXTINF:-1 group-title="azeri-muzik",turkuzplay1
-https://v2.catcast.tv/content/48591/index.m3u8?token=271e94db819fe493e3baa9a720de98dc
+https://v2.catcast.tv/content/48591/index.m3u8?token=dfd1804c5fe467d0c8e8589cd615d64c
 #EXTINF:-1 group-title="Catcast-Film-tv",kino-1
-https://kino-1.catcast.tv/content/38617/index.m3u8?token=0704f0e69c80b6d86cdea1f10712f365
+https://kino-1.catcast.tv/content/38617/index.m3u8?token=be7f48d1e332e5986bc84d556511bcb3
 #EXTINF:-1 group-title="Catcast-Film-tv",Fenix SSSR
-https://v2.catcast.tv/content/40102/index.m3u8?token=fc2fd6f22d149bfe340f21f069bdf893
+https://v2.catcast.tv/content/40102/index.m3u8?token=23760621cfc91ade53c488b34835b4b9
 #EXTINF:-1 group-title="Catcast-Film-tv",Detektiv-TV
-https://cityeden.catcast.tv/content/41327/index.m3u8?token=ed9a07a14ce35e5bf368edc3abd17dc0
+https://cityeden.catcast.tv/content/41327/index.m3u8?token=6d11dc4a3cab8871a0f5202eb3c1cfe7
 #EXTINF:-1 group-title="Catcast-Film-tv",Action-TV
-https://v2.catcast.tv/content/36517/index.m3u8?token=bd2c2c93b2f5f881964535d918ecae44
+https://v2.catcast.tv/content/36517/index.m3u8?token=56a5fbfde4ad3e2666bf326c9d194e5c
 #EXTINF:-1 group-title="Catcast-Film-tv",Komedi-az-TV
-https://v2.catcast.tv/content/50370/index.m3u8?token=a777c92a3fc930e3d99525ae8110c574
+https://v2.catcast.tv/content/50370/index.m3u8?token=ccbb9126dc575510587f39e9019c3297
 #EXTINF:-1 group-title="Catcast-Film-tv",PlayerCinema-TV
-https://v2.catcast.tv/content/50372/index.m3u8?token=788c6fe6b7c0ce573a1494b72dc48db6
+https://v2.catcast.tv/content/50372/index.m3u8?token=98017ca78efdde67b1a3807594f37f94
 #EXTINF:-1 group-title="Catcast-Film-tv",PlayerFilmAzerbaycan-TV
-https://v2.catcast.tv/content/50472/index.m3u8?token=f3152394d698c60c906bc4c49c922cb8
+https://v2.catcast.tv/content/50472/index.m3u8?token=9479f9289105b07d390a95772f3758a8
 #EXTINF:-1 group-title="Catcast-Film-tv",Azeri-Retro filmler
-https://v2.catcast.tv/content/50852/index.m3u8?token=2a51560481d91f8cb54dc577a9c7e83b
+https://v2.catcast.tv/content/50852/index.m3u8?token=80ea311f895ad8f5714aa0a38e626b67
 #EXTINF:-1 group-title="Catcast-Film-tv",playercinema-hind_filmleri-2
-https://v2.catcast.tv/content/50892/index.m3u8?token=3d4f6c202cb9d940d1524b1aec47d6aa
+https://v2.catcast.tv/content/50892/index.m3u8?token=d6f89e4a2b049468dd65c9d4e74c5e4b
 #EXTINF:-1 group-title="Catcast-Film-tv",playercinema-hind_filmleri-5
-https://v2.catcast.tv/content/50895/index.m3u8?token=f37b769355c871e6fb21f2249468370e
+https://v2.catcast.tv/content/50895/index.m3u8?token=0fdb723c0e9e3cbe9fdc4e41f1cd3ff7
 #EXTINF:-1 group-title="Catcast-Film-tv",playercinema-premium-5
-https://v2.catcast.tv/content/50961/index.m3u8?token=0dd6f2bf46ef6ccffcd4eb68756d5b38
+https://v2.catcast.tv/content/50961/index.m3u8?token=7ce1be0d8136f5fe6bce202503086207
 #EXTINF:-1 group-title="Azeri",Ayaz TV
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
 #EXTINF:-1 group-title="Rus",Indiyskoye Kino (576p)
